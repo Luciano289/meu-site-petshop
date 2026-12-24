@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Donna Pet Store Banho e Tosa — carinho, cuidado e beleza para seu pet.">
+  <title>Donna Pet Store | Banho e Tosa</title>
+  <style>
+    :root {
+      --pink: #ec5b9b;
+      --pink-dark: #c93679;
+      --pink-light: #fff0f6;
+      --pink-soft: #ffe0ed;
+      --text: #4b2638;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      color: var(--text);
+      background: #fff8fb;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; }
+    header {
+      background: linear-gradient(120deg, #f7a6c8, #e94f94);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 18px #a72d6020;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-icon {
+      width: 54px; height: 54px; border-radius: 50%;
+      display: grid; place-items: center; background: white;
+      color: var(--pink-dark); font-size: 29px;
+    }
+    .brand h1 { font-size: clamp(1.25rem, 3vw, 1.8rem); line-height: 1.15; }
+    .brand span { font-size: .83rem; letter-spacing: 2px; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: white; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      min-height: 440px;
+      padding: 75px 7%;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 35px;
+      background: radial-gradient(circle at 80% 35%, #ffd5e6 0 18%, transparent 18.5%), var(--pink-light);
+    }
+    .eyebrow { color: var(--pink-dark); font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+    .hero h2 { font-size: clamp(2.4rem, 5vw, 4.3rem); line-height: 1.08; margin: 12px 0 18px; }
+    .hero h2 em { color: var(--pink); font-style: normal; }
+    .hero p { max-width: 570px; font-size: 1.12rem; margin-bottom: 27px; }
+    .button {
+      display: inline-block; background: var(--pink); color: white;
+      padding: 13px 24px; border-radius: 30px; font-weight: bold;
+      box-shadow: 0 7px 18px #df4e8a35; transition: .2s;
+    }
+    .button:hover { background: var(--pink-dark); transform: translateY(-2px); }
+    .hero-art {
+      min-height: 270px; display: grid; place-items: center;
+      border: 3px dashed #f3a2c3; border-radius: 48% 52% 46% 54%;
+      background: #fff; font-size: clamp(6rem, 15vw, 10rem);
+      box-shadow: 0 15px 35px #c9367918;
+    }
+    section { padding: 65px 7%; }
+    .section-title { text-align: center; margin-bottom: 34px; }
+    .section-title h2 { color: var(--pink-dark); font-size: clamp(1.8rem, 4vw, 2.5rem); }
+    .section-title p { color: #80566a; margin-top: 7px; }
+    .services { background: white; }
+    .cards {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 18px; max-width: 1100px; margin: auto;
+    }
+    .card {
+      background: var(--pink-light); border: 1px solid #f9c6da;
+      padding: 23px; border-radius: 18px; text-align: center;
+      transition: .2s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px #c9367917; }
+    .card .icon { font-size: 2rem; margin-bottom: 8px; }
+    .card h3 { color: var(--pink-dark); margin-bottom: 5px; }
+    .taxi { background: linear-gradient(120deg, #ffe3ef, #fff4f8); text-align: center; }
+    .taxi-box {
+      max-width: 850px; margin: auto; padding: 30px;
+      background: white; border-radius: 22px; border: 2px solid #f7b5d0;
+    }
+    .taxi-box .big-icon { font-size: 3rem; }
+    .about { background: white; text-align: center; }
+    .about p { max-width: 760px; margin: auto; font-size: 1.08rem; }
+    .contact { text-align: center; background: var(--pink-light); }
+    .socials { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 22px; }
+    .socials a {
+      display: inline-block; padding: 12px 20px; border-radius: 28px;
+      color: white; background: var(--pink); font-weight: bold;
+    }
+    .socials a:hover { background: var(--pink-dark); }
+    footer { background: #bd3b76; color: white; text-align: center; padding: 22px 7%; }
+    footer small { opacity: .9; }
+    @media (max-width: 760px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 14px; }
+      .hero { grid-template-columns: 1fr; text-align: center; padding-top: 55px; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .hero-art { min-height: 210px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 48px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#inicio" aria-label="Donna Pet Store - início" style="color:white">
+      <div class="brand-icon">🐾</div>
+      <div><h1>Donna Pet Store</h1><span>BANHO E TOSA</span></div>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div>
+        <div class="eyebrow">Carinho em cada cuidado</div>
+        <h2>Seu pet lindo,<br><em>feliz e cheiroso!</em></h2>
+        <p>Na Donna Pet Store, seu melhor amigo recebe cuidado especial, carinho e atenção em cada detalhe.</p>
+        <a class="button" href="#servicos">Conheça nossos serviços</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de patinhas e cachorro">🐶🐾</div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="section-title">
+        <h2>Nossos serviços</h2>
+        <p>Cuidados especiais para deixar seu companheiro ainda mais bonito e saudável.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">🛁</div><h3>Banho</h3><p>Banho cuidadoso para seu pet ficar limpinho e cheiroso.</p></article>
+        <article class="card"><div class="icon">✂️</div><h3>Tosa na máquina</h3><p>Acabamento prático e confortável para seu bichinho.</p></article>
+        <article class="card"><div class="icon">🐩</div><h3>Tosa na tesoura</h3><p>Corte detalhado para valorizar a pelagem do seu pet.</p></article>
+        <article class="card"><div class="icon">🐾</div><h3>Tosa higiênica</h3><p>Higiene e cuidado nas regiões que precisam de atenção.</p></article>
+        <article class="card"><div class="icon">✨</div><h3>Hidratação</h3><p>Tratamento para ajudar a manter a pelagem macia.</p></article>
+        <article class="card"><div class="icon">🧴</div><h3>Anti-pulgas</h3><p>Opção de cuidado antipulgas conforme a necessidade do pet.</p></article>
+        <article class="card"><div class="icon">🤍</div><h3>Branqueador</h3><p>Produto específico para pelagens brancas.</p></article>
+        <article class="card"><div class="icon">🖤</div><h3>Escurecedor</h3><p>Produto específico para pelagens escuras.</p></article>
+        <article class="card"><div class="icon">🪮</div><h3>Remoção de subpelos</h3><p>Retirada dos pelos soltos da camada interna da pelagem.</p></article>
+        <article class="card"><div class="icon">🧼</div><h3>Desembolo</h3><p>Cuidado para ajudar a desfazer nós e embaraços.</p></article>
+        <article class="card"><div class="icon">💅</div><h3>Corte de unhas</h3><p>Manutenção das unhas com atenção e delicadeza.</p></article>
+        <article class="card"><div class="icon">👂</div><h3>Limpeza de ouvidos</h3><p>Higienização externa e cuidadosa dos ouvidos.</p></article>
+        <article class="card"><div class="icon">🦷</div><h3>Escovação de dentes</h3><p>Higiene bucal para complementar os cuidados do seu pet.</p></article>
+      </div>
+    </section>
+
+    <section class="taxi">
+      <div class="taxi-box">
+        <div class="big-icon">🚕🐶</div>
+        <h2 style="color:var(--pink-dark); margin:8px 0">Taxi-Pet</h2>
+        <p>Mais praticidade para você e conforto para seu melhor amigo. Consulte a disponibilidade e as condições do nosso serviço Taxi-Pet.</p>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="section-title"><h2>Um carinho especial para seu pet</h2></div>
+      <p>A <strong>Donna Pet Store Banho e Tosa</strong> acredita que cada pet merece ser tratado com amor, respeito e cuidado. Nosso objetivo é proporcionar uma experiência tranquila, com atenção à higiene, à beleza e ao bem-estar do seu companheiro.</p>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="section-title">
+        <h2>Venha conhecer a Donna Pet Store!</h2>
+        <p>Acompanhe nosso trabalho e novidades nas redes sociais.</p>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/donnapetstore/" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+        <a href="https://www.facebook.com/donnapetstore/" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+        <a href="https://wa.me/5548984226575" target="_blank" rel="noopener noreferrer">💬 WhatsApp: (48) 98422-6575</a>
+        <a href="mailto:donnapetstore22@gmail.com">✉️ donnapetstore22@gmail.com</a>
+        <a href="https://maps.app.goo.gl/S4RcZ8fCUW68Hwon7" target="_blank" rel="noopener noreferrer">📍 Ver endereço no Google Maps</a>
+      </div>
+      <div style="margin-top:22px; line-height:2">
+        <p><strong>WhatsApp:</strong> <a style="color:var(--pink-dark)" href="https://wa.me/5548984226575" target="_blank" rel="noopener noreferrer">(48) 98422-6575</a></p>
+        <p><strong>E-mail:</strong> <a style="color:var(--pink-dark)" href="mailto:donnapetstore22@gmail.com">donnapetstore22@gmail.com</a></p>
+        <p><strong>Endereço:</strong> <a style="color:var(--pink-dark)" href="https://maps.app.goo.gl/S4RcZ8fCUW68Hwon7" target="_blank" rel="noopener noreferrer">Clique aqui para abrir no Google Maps</a></p>
+      </div>
+      <p style="margin-top:18px; font-weight:bold">@donnapetstore</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Donna Pet Store — Banho e Tosa</strong></p>
+    <small>Feito com 💗 para quem ama os pets.</small>
+  </footer>
+</body>
+</html>
